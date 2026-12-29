@@ -43,7 +43,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hero .boite{display:grid;gap:24px;padding-block:36px 28px}
 .hero h1{font-size:clamp(2.6rem,12vw,4.2rem);line-height:1.1}.hero h1 span{display:block}.hero h1 span+span{color:var(--bleu)}
 .hero p{font-size:1.1rem;max-width:36ch;margin-block:14px 22px}
-.etagere{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:440px}.etagere svg{width:100%;height:auto}
+.etagere{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:440px}.etagere img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--rond)}
 .options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
 .options a{padding:16px;text-decoration:none;display:grid;gap:4px;align-content:start;border:var(--ligne);border-radius:var(--rond)}
 .options a:hover{border-color:var(--bleu)}.options strong{font-size:1.15rem;color:var(--bleu)}.options span{font-size:.95rem;color:var(--gris)}

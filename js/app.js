@@ -146,7 +146,7 @@ async function reduirePhoto(fichier) {
 const PAGES = {
   accueil: {
     rendu() {
-      $("#etagere").innerHTML = ["chaise", "tajine", "lampe", "livres"].map(svgArt).join("");
+      $("#etagere").innerHTML = ["chaise", "tajine", "lampe", "velo"].map(n => `<img src="images/${n}.jpg" alt="">`).join("");
       $("#recentes").innerHTML = toutes().filter(a => !a.fini).slice(0, 4).map(carte).join("");
     },
   },
