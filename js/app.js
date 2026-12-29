@@ -39,13 +39,24 @@ const ICONES = {
 };
 const LIENS = { accueil: "index.html", annonces: "annonces.html", publier: "publier.html", profil: "profil.html" };
 
+function basculerMenu(ouvert = !$("#menu").classList.contains("ouvert")) {
+  $("#menu").classList.toggle("ouvert", ouvert);
+  $(".ouvrir").setAttribute("aria-expanded", ouvert);
+}
+document.addEventListener("click", e => { if (!e.target.closest("#entete")) basculerMenu(false); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && $("#menu").classList.contains("ouvert")) { basculerMenu(false); $(".ouvrir").focus(); }
+});
+
 function cadre() {
   const page = document.body.dataset.page;
   const liens = icone => Object.entries(LIENS).map(([k, h]) =>
     `<a href="${h}"${k === page ? ' aria-current="page"' : ""}>${icone ? `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONES[k]}</svg>` : ""}${t(k)}</a>`).join("");
   $("#entete").innerHTML = `<div class="boite"><a class="logo" href="index.html" aria-label="INhouse"><b>IN</b>house</a>
-    <nav class="liens" aria-label="INhouse">${liens(false)}</nav>
-    <button class="langue" type="button" lang="${langue === "fr" ? "ar" : "fr"}" aria-label="${t("langue_aria")}">${t("langue")}</button></div>`;
+    <nav class="liens" id="menu" aria-label="${t("menu")}">${liens(false)}</nav>
+    <button class="langue" type="button" lang="${langue === "fr" ? "ar" : "fr"}" aria-label="${t("langue_aria")}">${t("langue")}</button>
+    <button class="ouvrir" type="button" aria-expanded="false" aria-controls="menu" aria-label="${t("menu")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-menu" d="M3 6h18M3 12h18M3 18h18"/><path class="i-croix" d="M5 5l14 14M19 5 5 19"/></svg></button></div>`;
+  $(".ouvrir").onclick = () => basculerMenu();
   $("#barre").innerHTML = liens(true);
   $("#pied").innerHTML = `<div class="boite"><p>${t("pied")}</p></div>`;
   $(".langue").onclick = () => { langue = langue === "fr" ? "ar" : "fr"; ecrire("langue", langue); afficher(); $(".langue").focus(); };

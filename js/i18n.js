@@ -2,7 +2,7 @@
 const TEXTES = {
   fr: {
     accueil: "Accueil", annonces: "Annonces", publier: "Publier", profil: "Profil",
-    langue: "عربي", langue_aria: "Passer en arabe",
+    menu: "Menu", langue: "عربي", langue_aria: "Passer en arabe",
     pied: "Prototype : données d'exemple, sans compte ni paiement. Vos annonces restent dans ce navigateur.",
     gratuit: "Gratuit", dh: "{n} DH", dh_jour: "{n} DH / jour", a_recycler: "À recycler",
     resultats: "{n} annonces", resultat: "1 annonce", tous_quartiers: "Tous les quartiers", toutes_cat: "Toutes les catégories", tout: "Tout",
@@ -33,7 +33,7 @@ const TEXTES = {
   },
   ar: {
     accueil: "الرئيسية", annonces: "الإعلانات", publier: "أنشر", profil: "حسابي",
-    langue: "Français", langue_aria: "التبديل إلى الفرنسية",
+    menu: "القائمة", langue: "Français", langue_aria: "التبديل إلى الفرنسية",
     pied: "نموذج أولي: بيانات تجريبية، بدون حساب ولا أداء. إعلاناتك تبقى في هذا المتصفح.",
     gratuit: "مجاني", dh: "{n} درهم", dh_jour: "{n} درهم / اليوم", a_recycler: "لإعادة التدوير",
     resultats: "عدد الإعلانات: {n}", resultat: "إعلان واحد", tous_quartiers: "كل الأحياء", toutes_cat: "كل الأصناف", tout: "الكل",

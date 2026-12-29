@@ -18,9 +18,14 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* En-tête et navigation */
 .entete{background:var(--blanc);border-bottom:var(--ligne);position:sticky;top:0;z-index:20}
-.entete .boite{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.entete .boite{display:flex;align-items:center;justify-content:space-between;gap:8px;height:64px}.entete .langue{margin-inline-start:auto}
 .logo{font:400 1.5rem/1 "Anton",Impact,sans-serif;text-decoration:none;direction:ltr}.logo b{font-weight:400;color:var(--bleu)}
 .liens{display:none;gap:4px}
+.liens.ouvert{display:grid;position:absolute;inset:100% 0 auto;background:var(--blanc);border-block:var(--ligne);padding:8px 16px 14px;box-shadow:0 12px 24px rgb(20 20 20/.1)}
+.liens.ouvert a{padding:13px 12px;font-size:1.1rem}
+.ouvrir{display:grid;place-items:center;width:48px;height:48px;border:var(--bord);border-radius:var(--rond);background:var(--blanc);cursor:pointer}
+.ouvrir svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.ouvrir .i-croix,.ouvrir[aria-expanded=true] .i-menu{display:none}.ouvrir[aria-expanded=true] .i-croix{display:inline}
 .liens a{text-decoration:none;padding:8px 14px;border-radius:var(--rond)}
 .liens a:hover{background:var(--fond)}.liens a[aria-current]{color:var(--bleu);font-weight:700}
 .langue{background:none;border:0;border-radius:var(--rond);padding:0 12px;height:44px;cursor:pointer}.langue:hover{background:var(--fond)}
@@ -106,7 +111,8 @@ dialog form,dialog .pile{display:grid;gap:16px}dialog canvas{width:min(100%,44dv
 .ligne .btn{min-height:44px;padding:4px 14px}.fini .visuel{filter:grayscale(1);opacity:.6}
 
 @media(min-width:760px){
-  body{padding-bottom:0}.barre{display:none}.liens{display:flex}
+  body{padding-bottom:0}.barre,.ouvrir{display:none}
+  .liens,.liens.ouvert{display:flex;position:static;border:0;padding:0;box-shadow:none;margin-inline-start:auto}.liens.ouvert a{padding:8px 14px;font-size:1rem}
   .section{padding-block:52px}.grille{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 20px}
   .hero .boite{grid-template-columns:1.2fr 1fr;align-items:center;padding-block:64px}.etagere{grid-template-columns:1fr 1fr;gap:20px;max-width:340px;justify-self:end}
   .options{grid-template-columns:repeat(4,1fr)}
