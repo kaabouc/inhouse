@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Publier un objet | INhouse</title>
+  <meta name="description" content="Donnez, vendez, louez ou recyclez un objet en quelques champs.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232430C9' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FFE03D' d='M6 7h5v18H6zM14 7h5l3 9V7h4v18h-4l-4-10v10h-4z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lalezar&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="publier">
+<a class="saut" href="#contenu" data-i18n="aller">Aller au contenu</a>
+<header class="entete" id="entete"></header>
+<main id="contenu">
+<section class="section boite">
+  <h1 data-i18n="p_titre" style="margin-bottom:22px">Publier un objet</h1>
+  <form class="form" id="form" novalidate>
+    <p class="interdit" data-i18n="p_interdit">Interdits : médicaments, aliments, produits dangereux et armes.</p>
+    <div class="champ">
+      <label for="photo" data-i18n="p_photo">Photo</label>
+      <div class="photo"><img id="apercu" alt="" hidden>
+        <div class="vide-photo" id="photo-vide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg><span data-i18n="p_photo_btn">Ajouter une photo</span></div>
+        <input type="file" id="photo" accept="image/*"></div>
+      <p class="erreur" id="err-photo" role="alert"></p>
+    </div>
+    <div class="champ"><label for="titre" data-i18n="p_nom">Titre</label><input type="text" id="titre" maxlength="60" placeholder="Ex. : chaise en bois" data-i18n-ph="p_nom_ph"><p class="erreur" id="err-titre" role="alert"></p></div>
+    <fieldset><legend data-i18n="p_type">Vous voulez faire quoi ?</legend><div class="puces" id="types"></div></fieldset>
+    <div class="duo"><div class="champ"><label for="cat" data-i18n="p_cat">Catégorie</label><select id="cat"></select><p class="erreur" id="err-cat" role="alert"></p></div><div class="champ"><label for="etat" data-i18n="p_etat">État</label><select id="etat"></select><p class="erreur" id="err-etat" role="alert"></p></div></div>
+    <div class="champ"><label for="quartier" data-i18n="p_quartier">Quartier</label><select id="quartier"></select><p class="erreur" id="err-quartier" role="alert"></p></div>
+    <div class="champ" id="zone-prix" style="gap:16px">
+      <div class="conseil"><span><b data-i18n="p_conseil">Prix conseillé</b> <span class="simu" data-i18n="simulation">IA simulée</span></span><strong id="fourchette" aria-live="polite"></strong><button class="btn" type="button" id="utiliser" data-i18n="p_utiliser">Utiliser ce prix</button></div>
+      <div class="champ"><label for="prix" id="lbl-prix">Prix (DH)</label><input type="number" id="prix" min="1" step="1" inputmode="numeric"><p id="commission"></p><p class="erreur" id="err-prix" role="alert"></p></div>
+    </div>
+    <div class="champ"><label for="desc" data-i18n="p_desc">Description (facultatif)</label><textarea id="desc" maxlength="500"></textarea><p class="erreur" id="err-desc" role="alert"></p></div>
+    <div class="champ"><label for="prenom" data-i18n="p_prenom">Votre prénom</label><input type="text" id="prenom" maxlength="30" autocomplete="given-name"><p class="erreur" id="err-prenom" role="alert"></p></div>
+    <div class="champ" style="gap:14px">
+      <label class="coche"><input type="checkbox" id="accord"><span data-i18n="p_accord">J'accepte les contacts par WhatsApp</span></label>
+      <p data-i18n="p_accord_p">Sans votre accord, aucun numéro n'est affiché : on passe par la demande de réservation.</p>
+      <div id="zone-tel" hidden><div class="champ"><label for="tel" data-i18n="p_tel">Numéro WhatsApp</label><input type="tel" id="tel" autocomplete="tel" dir="ltr" placeholder="06 12 34 56 78"><p class="erreur" id="err-tel" role="alert"></p></div></div>
+    </div>
+    <p class="erreur" id="err-envoi" role="alert"></p>
+    <button class="btn bleu plein" type="submit" data-i18n="p_envoyer">Publier l'annonce</button>
+  </form>
+</section>
+</main>
+<footer class="pied" id="pied"></footer>
+<nav class="barre" id="barre" aria-label="Navigation"></nav>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

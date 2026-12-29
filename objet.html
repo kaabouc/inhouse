@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Annonce | INhouse</title>
+  <meta name="description" content="Détails d'un objet sur INhouse.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232430C9' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FFE03D' d='M6 7h5v18H6zM14 7h5l3 9V7h4v18h-4l-4-10v10h-4z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lalezar&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="objet">
+<a class="saut" href="#contenu" data-i18n="aller">Aller au contenu</a>
+<header class="entete" id="entete"></header>
+<main id="contenu">
+<section class="section boite" id="fiche"></section>
+</main>
+<footer class="pied" id="pied"></footer>
+<nav class="barre" id="barre" aria-label="Navigation"></nav>
+<dialog id="d-res" aria-labelledby="h-res"><form id="f-res" novalidate>
+  <h2 id="h-res" data-i18n="d_res">Demande de réservation</h2>
+  <div class="champ"><label for="r-nom" data-i18n="d_nom">Votre prénom</label><input type="text" id="r-nom" maxlength="30" autocomplete="given-name"><p class="erreur" id="err-r-nom" role="alert"></p></div>
+  <div class="champ"><label for="r-date" data-i18n="d_date">Date de retrait</label><input type="date" id="r-date"><p class="erreur" id="err-r-date" role="alert"></p></div>
+  <div class="champ"><label for="r-msg" data-i18n="d_msg">Message (facultatif)</label><textarea id="r-msg" maxlength="300"></textarea></div>
+  <div class="actions"><button class="btn bleu" type="submit" data-i18n="d_envoyer">Enregistrer la demande</button><button class="btn" type="button" data-fermer data-i18n="d_annuler">Annuler</button></div>
+</form></dialog>
+<dialog id="d-sig" aria-labelledby="h-sig"><form id="f-sig">
+  <h2 id="h-sig" data-i18n="d_sig">Signaler l'annonce</h2>
+  <div><label class="radio"><input type="radio" name="motif" value="interdit" checked><span data-i18n="d_sig1">Objet interdit ou dangereux</span></label><label class="radio"><input type="radio" name="motif" value="arnaque"><span data-i18n="d_sig2">Fausse annonce</span></label><label class="radio"><input type="radio" name="motif" value="contenu"><span data-i18n="d_sig3">Contenu déplacé</span></label><label class="radio"><input type="radio" name="motif" value="autre"><span data-i18n="d_sig4">Autre raison</span></label></div>
+  <div class="actions"><button class="btn orange" type="submit" data-i18n="d_sig_ok">Signaler</button><button class="btn" type="button" data-fermer data-i18n="d_annuler">Annuler</button></div>
+</form></dialog>
+<dialog id="d-boost" aria-labelledby="h-boost"><div class="pile">
+  <h2 id="h-boost" data-i18n="d_boost">Votre affiche à partager</h2>
+  <canvas id="affiche" width="1080" height="1350" role="img" aria-labelledby="h-boost"></canvas>
+  <p><span class="simu" data-i18n="simulation">IA simulée</span> <span data-i18n="d_boost_p">Affiche composée automatiquement depuis la photo, sans vraie IA dans cette version.</span></p>
+  <div class="actions"><button class="btn bleu" type="button" id="telecharger" data-i18n="d_tele">Télécharger</button><button class="btn vert" type="button" id="partager" data-i18n="d_part">Partager</button><button class="btn" type="button" data-fermer data-i18n="fermer">Fermer</button></div>
+</div></dialog>
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

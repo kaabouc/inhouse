@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>INhouse | Jette pas. INhouse-le.</title>
+  <meta name="description" content="Donner, vendre à petit prix, louer ou recycler les objets qui dorment à la maison, à Marrakech et Safi.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232430C9' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FFE03D' d='M6 7h5v18H6zM14 7h5l3 9V7h4v18h-4l-4-10v10h-4z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lalezar&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="accueil">
+<a class="saut" href="#contenu" data-i18n="aller">Aller au contenu</a>
+<header class="entete" id="entete"></header>
+<main id="contenu">
+<section class="hero">
+  <div class="boite">
+    <div>
+      <h1><span data-i18n="h_titre1">Jette pas.</span><span data-i18n="h_titre2">INhouse-le.</span></h1>
+      <p data-i18n="h_intro">Les objets qui dorment chez vous méritent une 2e vie, tout près, à Marrakech et Safi.</p>
+      <div class="actions">
+        <a class="btn bleu" href="publier.html" data-i18n="h_cta">Publier un objet</a>
+        <a class="btn" href="annonces.html" data-i18n="h_cta2">Voir les annonces</a>
+      </div>
+    </div>
+    <div class="etagere" id="etagere"></div>
+  </div>
+</section>
+<section class="section boite">
+  <h2 data-i18n="o_titre">Vous en faites quoi ?</h2>
+  <div class="options">
+    <a href="publier.html?type=don"><strong data-i18n="o_don">Je donne</strong><span data-i18n="o_don_p">Gratuit, à qui en a besoin.</span></a>
+    <a href="publier.html?type=vente"><strong data-i18n="o_vente">Je vends</strong><span data-i18n="o_vente_p">À petit prix.</span></a>
+    <a href="publier.html?type=location"><strong data-i18n="o_loc">Je loue</strong><span data-i18n="o_loc_p">À la journée, et ça revient.</span></a>
+    <a href="publier.html?type=recyclage"><strong data-i18n="o_rec">Je recycle</strong><span data-i18n="o_rec_p">Pour les pièces ou la matière.</span></a>
+  </div>
+</section>
+<section class="section boite" style="padding-top:0">
+  <div class="tete"><h2 data-i18n="r_titre">Fraîchement déposé</h2><a href="annonces.html" data-i18n="r_tout">Toutes les annonces</a></div>
+  <div class="grille" id="recentes"></div>
+</section>
+<section class="section tarifs" id="tarifs">
+  <div class="boite">
+    <div><h2 data-i18n="t_titre">Les tarifs</h2><p data-i18n="t_note">Pour information : aucun paiement dans cette version.</p></div>
+    <dl>
+      <div><dt data-i18n="t_don">Don ou recyclage</dt><dd data-i18n="t_don_v">Gratuit</dd></div>
+      <div><dt data-i18n="t_vente">Vente ou location</dt><dd data-i18n="t_vente_v">10 % de commission</dd></div>
+      <div><dt data-i18n="t_avant">Annonce mise en avant</dt><dd data-i18n="t_avant_v">10 DH / semaine</dd></div>
+      <div><dt data-i18n="t_art">Compte artisan</dt><dd data-i18n="t_art_v">99 DH / mois</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied"></footer>
+<nav class="barre" id="barre" aria-label="Navigation"></nav>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
